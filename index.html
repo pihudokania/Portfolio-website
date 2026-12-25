@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pihu Dokania</title>
+<meta name="description" content="Pihu Dokania, computer science student and full-stack developer in Jamshedpur, India.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Pihu Dokania">
+<meta property="og:description" content="Computer science student building full-stack web products.">
+<!-- After deploying, add: <meta property="og:image" content="https://YOUR-DOMAIN/og.jpg"> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#sharex">Skip to work</a>
+
+<header class="bar">
+  <a class="name" href="#top">Pihu Dokania</a>
+  <nav aria-label="Main"><a href="#sharex">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="tools">
+    <button id="sound" type="button" aria-pressed="true">Sound on</button>
+    <button id="theme" type="button">Light</button>
+  </div>
+</header>
+<div id="tag" aria-hidden="true"></div>
+<div id="note" role="status"></div>
+
+<main>
+<section class="hero" id="top" data-pose>
+  <div class="intro">
+    <h1 aria-label="Pihu Dokania"><span class="split">Pihu</span><span class="split alt">Dokania</span></h1>
+    <p class="role">Computer science student building full-stack web products.</p>
+    <p class="cta"><a class="btn" href="#sharex">View work</a><a class="quiet" href="#contact">Get in touch</a></p>
+  </div>
+  <p class="hint"><span class="fine">Press any key, or type my name</span><span class="touch">Tap the keys</span></p>
+</section>
+
+<section class="work" id="sharex" data-pose data-press="sharex">
+  <div class="body">
+    <p class="award">Winner, Code Conqueror India 2026</p>
+    <h2>ShareX</h2>
+    <p class="lead">Campus equipment, booked fairly.</p>
+    <div class="fan">
+      <img src="img/sharex-home.webp" width="1180" height="760" alt="ShareX home page with search and an approved 3D printer booking">
+      <img src="img/sharex-features.webp" width="1180" height="760" alt="ShareX features: QR pickup pass, search in your own words, photo handovers">
+      <img src="img/sharex-rules.webp" width="1180" height="760" alt="ShareX page explaining who can join and the 12 checks behind every booking">
+    </div>
+    <p>A prototype for sharing labs, tools and rooms at NIT Jamshedpur. Every request is checked against 12 rules, and any that fail are explained. Built by a team in 48 hours.</p>
+    <p><b>My part:</b> authentication, the Explore and Badges sections, interface improvements and bug fixes.</p>
+    <p class="meta"><a href="#sharex-story" id="open-story">Read the case study</a><a href="https://sharex-alpha.vercel.app/">Visit site</a><a href="https://github.com/aryansinha1908/CodeConquerorHackathon">View code</a><span>React, Node.js, Express, MongoDB</span></p>
+  </div>
+</section>
+
+<section class="work right" id="kairos" data-pose data-press="kairos">
+  <div class="body">
+    <h2>Kairos</h2>
+    <p class="lead">The last safe moment to start.</p>
+    <div class="fan">
+      <img src="img/kairos-today.webp" width="1180" height="760" alt="Kairos today screen saying start by 8:15 PM today">
+      <img src="img/kairos-missions.webp" width="1180" height="760" alt="Kairos missions screen, a project broken into steps">
+      <img src="img/kairos-plan.webp" width="1180" height="760" alt="Kairos day plan with two work sessions">
+    </div>
+    <p>A planner that compares the work a student has left with the hours they are really free, then gives one clear start time. It includes accounts, synced data, a focus timer and optional AI-written steps.</p>
+    <p class="meta"><a href="https://kairos-final.vercel.app/">Visit site</a><a href="https://github.com/pihudokania/Kairos-final">View code</a><span>JavaScript, Node.js, Express, MongoDB</span></p>
+  </div>
+</section>
+
+<section class="work" id="more" data-pose data-press="more">
+  <div class="body">
+    <h2>More work</h2>
+    <ul class="index">
+      <li><h3>Hinglish scam detector</h3><p>Machine learning that flags scam messages written in mixed Hindi and English.</p><p class="kind">In progress</p></li>
+      <li><h3>Spotify clone</h3><p>A working music player interface in HTML, CSS and JavaScript.</p><p class="kind"><a href="https://spotify-clone-api-hpqe.onrender.com/">Visit site</a> <a href="https://github.com/pihudokania/spotify-clone">View code</a></p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="work right" id="about" data-pose data-press="about">
+  <div class="body">
+    <h2>About</h2>
+    <img class="portrait" src="img/pihu.jpg" width="800" height="1000" alt="Pihu smiling, seated in a cafe, in a floral top">
+    <p class="say" id="say">I started with programming fundamentals and stayed for the part where an idea becomes something people can use. I work across the stack and care about the small details.</p>
+    <dl>
+      <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, C, C++</dd></div>
+      <div><dt>Frontend</dt><dd>React, Next.js, Tailwind CSS</dd></div>
+      <div><dt>Backend</dt><dd>Node.js, Express, Socket.io, REST APIs</dd></div>
+      <div><dt>Databases</dt><dd>MongoDB, Redis, PostgreSQL, MySQL</dd></div>
+      <div><dt>Studying now</dt><dd>Data structures, backend engineering</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="contact" id="contact" data-pose data-press="contact">
+  <div class="body">
+    <h2>Let's work together</h2>
+    <p class="lead">Open to internships and collaborations.</p>
+    <ul>
+      <li><a href="mailto:pihuhhh19@gmail.com">Email <span>pihuhhh19@gmail.com</span></a></li>
+      <li><a href="https://www.linkedin.com/in/pihu-dokania-3399b1381/">LinkedIn <span>pihu-dokania</span></a></li>
+      <li><a href="https://github.com/pihudokania">GitHub <span>pihudokania</span></a></li>
+      <!-- Resume: <li><a href="resume.pdf">Resume <span>PDF</span></a></li> -->
+    </ul>
+    <p class="end">© 2026 Pihu Dokania. Jamshedpur, India.</p>
+  </div>
+</section>
+</main>
+
+<dialog id="story" aria-labelledby="story-title">
+  <div class="story-bar"><span>ShareX case study</span><button type="button" id="close-story">Close</button></div>
+  <article>
+    <h2 id="story-title">ShareX</h2>
+    <p class="lead">Winner of Code Conqueror India 2026, built by a team in 48 hours.</p>
+    <img src="img/sharex-home.webp" width="1180" height="760" alt="ShareX home page with search and an approved 3D printer booking">
+
+    <section><h3>The problem</h3><div>
+      <p>Departments own equipment, computing and rooms that sit underused. Students from outside a department can't easily see what exists, whether they are allowed to use it, or when it is free.</p>
+    </div></section>
+
+    <section><h3>What the team built</h3><div>
+      <p>One place to find and book it. Twelve rules run before a request is sent, and any that fail come with an explanation. From there, every step is recorded.</p>
+      <ol class="path"><li>Request</li><li>Rules checked</li><li>Approved</li><li>QR pickup</li><li>Returned</li></ol>
+    </div></section>
+
+    <section><h3>My part: signing in</h3><div>
+      <p>I built the registration, login and email verification screens. The six-digit code can be typed or pasted, moves between boxes by itself, and submits when it is complete. If the server asks people to slow down, the timer shows exactly how long to wait.</p>
+      <p>The form also reads a college email as you type and shows what it recognised. Here is a small recreation:</p>
+      <div class="try"><label for="roll">College email</label><input id="roll" type="email" autocomplete="off" spellcheck="false" value="2024ugcs001@nitjsr.ac.in"><output for="roll" id="roll-out"></output></div>
+    </div></section>
+
+    <section><h3>My part: training badges</h3><div>
+      <p>Some equipment needs training first. I built the section where members browse badges, request one with proof attached, and follow its status: requested, active, expired, rejected or revoked.</p>
+      <p>Photos are compressed in the browser before upload and PDFs are left untouched. Twelve tests cover the section.</p>
+    </div></section>
+
+    <section><h3>A decision I like</h3><div>
+      <p class="pull">When a session expires, ten requests can fail at once. They all wait for one refresh instead of asking for ten.</p>
+      <p>The first failed request starts the refresh and the others share its result. Each request is then retried once, so an expired session can't turn into a loop.</p>
+    </div></section>
+
+    <p class="meta"><a href="https://sharex-alpha.vercel.app/">Visit site</a><a href="https://github.com/aryansinha1908/CodeConquerorHackathon">View code</a><span>React, Node.js, Express, MongoDB, Redis</span></p>
+  </article>
+</dialog>
+<script src="keyboard.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
